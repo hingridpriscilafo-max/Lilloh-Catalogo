@@ -417,6 +417,51 @@ body {
   font-weight: 300;
 }
 
+/* === ABOUT KIT SECTION === */
+.about-kit {
+  padding: 60px 28px;
+  background: var(--cream);
+}
+
+.kit-card {
+  border: 1px solid var(--sand-light);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  background: white;
+}
+
+.kit-card:last-child {
+  margin-bottom: 0;
+}
+
+.kit-card-text {
+  padding: 28px 28px 20px;
+}
+
+.kit-card-text h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+
+.kit-card-text p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text-light);
+  font-weight: 300;
+}
+
+/* FIX: display:block remove o gap de baseline inline do img */
+.kit-card-img img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
 /* === CORPORATE SECTION === */
 .corporate {
   padding: 60px 28px;
@@ -794,6 +839,43 @@ body {
   </div>
   
   <p class="price-note">* Os valores podem ser alterados sem aviso prévio</p>
+</section>
+
+<!-- ABOUT KIT -->
+<section class="about-kit" id="about-kit">
+  <p class="section-label">O que está incluso</p>
+  <h2 class="catalog-title">Detalhes do Kit</h2>
+
+  <div class="kit-card">
+    <div class="kit-card-text">
+      <h3>Ecobag</h3>
+      <p>A embalagem do kit é uma ecobag de algodão cru reutilizável, com a logo Lilloh estampada.</p>
+    </div>
+    <div class="kit-card-img">
+      <img src="images/ecobag.jpeg" alt="Ecobag Lilloh">
+    </div>
+  </div>
+
+  <div class="kit-card">
+    <div class="kit-card-text">
+      <h3>Tag Personalizada</h3>
+      <p>Cada kit acompanha uma tag artesanal com o nome do bebê, impressa em papel kraft com cordão de juta.</p>
+    </div>
+    <div class="kit-card-img">
+      <img src="images/tag-personalizada.jpeg" alt="Tag Personalizada">
+    </div>
+  </div>
+
+  <div class="kit-card">
+    <div class="kit-card-text">
+      <h3>Caixa em Pinus</h3>
+      <p>As caixas são feitas em pinus com a logo gravada a laser.</p>
+    </div>
+    <div class="kit-card-img">
+      <img src="images/caixa-pinus.jpeg" alt="Caixa em Pinus">
+    </div>
+  </div>
+
 </section>
 
 <!-- INFO -->
